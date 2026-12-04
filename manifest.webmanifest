@@ -1,0 +1,13 @@
+{
+  "name": "إنجليزي A1 في 90 يومًا",
+  "short_name": "إنجليزي A1",
+  "description": "منهج مجاني لتعلم الإنجليزية من الصفر في 90 يومًا",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1d4ed8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
